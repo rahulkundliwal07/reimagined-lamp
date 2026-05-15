@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF Flipbook Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>PDF Flipbook Viewer</h1>
+    <label class="file-pick">
+      <span>Open PDF</span>
+      <input id="pdfInput" type="file" accept="application/pdf" />
+    </label>
+  </header>
+
+  <main>
+    <p class="hint">
+      First page is shown as the cover, last page as the back cover. Scroll to flip through inner pages,
+      or drag a page with your mouse to flip manually.
+    </p>
+    <section id="flipbook" class="flipbook" aria-live="polite"></section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs" type="module"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
